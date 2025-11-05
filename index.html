@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrgamerzOG - Video Editor</title>
+    <!-- Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font --><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <!-- Custom Styles --><style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* Fallback color */
+            color: #E5E7EB; /* gray-200 */
+            position: relative; /* For video background */
+            overflow-x: hidden; /* Prevent horizontal scroll */
+        }
+        .video-background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: -1; /* Send to background */
+        }
+        .video-background video {
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            object-fit: cover; /* Cover the entire area */
+        }
+        .video-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(17, 24, 39, 0.8); /* Dark overlay for readability */
+            backdrop-filter: blur(5px); /* Optional: slight blur effect */
+            z-index: -1; /* Below content, above video */
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #3B82F6, #60A5FA);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .tag {
+            display: inline-block;
+            background-color: rgba(55, 65, 81, 0.7); /* Slightly transparent tag background */
+            color: #D1D5DB; /* gray-300 */
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+            backdrop-filter: blur(3px); /* Optional: blur for tags */
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Video Background --><div class="video-background">
+        <video autoplay muted loop playsinline>
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-man-editing-a-video-29219-large.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div> <!-- Dark overlay for text readability --></div>
+    <!-- End Video Background --><!-- Container --><div class="relative z-10 max-w-6xl mx-auto px-6 py-12 md:py-24">
+
+        <!-- Header / Hero Section --><header class="mb-16 md:mb-24">
+            <h1 class="text-5xl md:text-7xl font-black uppercase tracking-tighter mb-2">
+                Urgamerz<span class="text-gradient">OG</span>
+            </h1>
+            <h2 class="text-xl md:text-2xl font-semibold text-gray-400 mb-6">Video Editor</h2>
+            <p class="text-lg md:text-xl text-gray-300 max-w-3xl leading-relaxed">
+                I'm the <span class="text-white font-bold">'third step'</span> in video production. I specialize in transforming rough cuts into polished, final masterpieces. My expertise lies in fine-tuning the edit, color grading, sound design, and motion graphics to bring the story to life.
+            </p>
+        </header>
+        <!-- End Header --><!-- Selected Work Section --><section class="mb-16 md:mb-24">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8">Selected Work</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Project 1 --><a href="https://www.youtube.com/@UrgamerzOG50" target="_blank" rel="noopener noreferrer" class="block">
+                    <div class="bg-gray-900/70 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl hover:shadow-blue-500/20 h-full backdrop-blur-sm">
+                        <img src="https://placehold.co/600x400/1F2937/E5E7EB?text=Corporate+Anthem" 
+                             alt="Corporate Anthem project thumbnail"
+                             class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Corporate Anthem</h3>
+                        <p class="text-gray-400 mb-4">Full-service post-production for a major tech brand's 2025 keynote.</p>
+                        <div>
+                            <span class="tag">Color Grading</span>
+                            <span class="tag">Sound Mix</span>
+                            <span class="tag">Motion Graphics</span>
+                        </div>
+                    </div>
+                    </div>
+                </a>
+
+                <!-- Project 2 --><a href="https://www.youtube.com/@UrgamerzOG50" target="_blank" rel="noopener noreferrer" class="block">
+                    <div class="bg-gray-900/70 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl hover:shadow-blue-500/20 h-full backdrop-blur-sm">
+                        <img src="https://placehold.co/600x400/1F2937/E5E7EB?text=Indie+Short" 
+                             alt="Indie Short project thumbnail"
+                             class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Indie Short: 'The Wait'</h3>
+                        <p class="text-gray-400 mb-4">Edited and graded an award-winning short film, focusing on dramatic tension.</p>
+                        <div>
+                            <span class="tag">Story Editing</span>
+                            <span class="tag">Cinematic Color</span>
+                            <span class="tag">Foley</span>
+                        </div>
+                    </div>
+                    </div>
+                </a>
+
+                <!-- Project 3 --><a href="https://www.youtube.com/@UrgamerzOG50" target="_blank" rel="noopener noreferrer" class="block">
+                    <div class="bg-gray-900/70 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl hover:shadow-blue-500/20 h-full backdrop-blur-sm">
+                        <img src="https://placehold.co/600x400/1F2937/E5E7EB?text=Social+Media" 
+                             alt="Social Media Campaign project thumbnail"
+                             class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Social Media Campaign</h3>
+                        <p class="text-gray-400 mb-4">Dozens of high-impact, fast-paced edits for a lifestyle brand's TikTok/Reels.</p>
+                        <div>
+                            <span class="tag">Fast-Paced Edits</span>
+                            <span class="tag">Sound Design</span>
+                        </div>
+                    </div>
+                    </div>
+                </a>
+
+                <!-- Project 4 --><a href="https://www.youtube.com/@UrgamerzOG50" target="_blank" rel="noopener noreferrer" class="block">
+                    <div class="bg-gray-900/70 rounded-lg overflow-hidden shadow-lg transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl hover:shadow-blue-500/20 h-full backdrop-blur-sm">
+                        <img src="https://placehold.co/600x400/1F2937/E5E7EB?text=Music+Video" 
+                             alt="Music Video project thumbnail"
+                             class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Music Video</h3>
+                        <p class="text-gray-400 mb-4">Dynamic editing and stylized color for a local artist's debut single.</p>
+                        <div>
+                            <span class="tag">VFX</span>
+                            <span class="tag">Stylized Color</span>
+                        </div>
+                    </div>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+        <!-- End Selected Work --><!-- Toolkit Section --><section class="mb-16 md:mb-24">
+            <h2 class="text-3xl md:text-4xl font-bold mb-8">My Toolkit</h2>
+            <ul class="space-y-4 max-w-3xl">
+                <li class="flex items-start">
+                    <span class="text-blue-400 font-bold mr-3 mt-1">✓</span>
+                    <p><strong>Fine Cut & Pacing:</strong> Perfecting the pace, rhythm, and flow of every sequence.</p>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-blue-400 font-bold mr-3 mt-1">✓</span>
+                    <p><strong>Color Correction & Grading:</strong> Setting the mood and ensuring visual consistency.</p>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-blue-400 font-bold mr-3 mt-1">✓</span>
+                    <p><strong>Sound Design & Mixing:</strong> Cleaning dialogue, adding effects, and balancing music for impact.</p>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-blue-400 font-bold mr-3 mt-1">✓</span>
+                    <p><strong>Motion Graphics:</strong> Crafting clean titles, lower thirds, and simple VFX.</p>
+                </li>
+            </ul>
+        </section>
+        <!-- End Toolkit --><!-- Contact Section --><section>
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Let's Create Together</h2>
+            <p class="text-lg md:text-xl text-gray-300 max-w-3xl leading-relaxed mb-8">
+                Have a project in mind or a rough cut that needs polishing? I'm currently available for freelance opportunities.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=urgamerz50@gmail.com" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="inline-block bg-blue-600 text-white font-bold text-lg px-8 py-3 rounded-lg hover:bg-blue-700 transition-colors duration-300 text-center">
+                    urgamerz50@gmail.com
+                </a>
+                
+                <div class="flex items-center justify-center sm:justify-start gap-6 text-gray-400">
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-400 transition-colors">LinkedIn</a>
+                    <a href="https://vimeo.com/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-400 transition-colors">Vimeo</a>
+                    <a href="https://www.youtube.com/@UrgamerzOG50" target="_blank" rel="noopener noreferrer" class="hover:text-blue-400 transition-colors">YouTube</a>
+                </div>
+            </div>
+        </section>
+        <!-- End Contact --></div>
+
+    <!-- Footer --><footer class="relative z-10 text-center py-8 mt-12 border-t border-gray-800">
+        <p class="text-gray-500">&copy; 2025 UrgamerzOG</p>
+    </footer>
+    <!-- End Footer --></body>
+</html>
